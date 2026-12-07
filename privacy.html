@@ -1,27 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - SheetPDF</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — SheetPDF</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #F7F5F0; --surface: #FFFFFF; --border: #E2DDD5; --text: #1A1714; --muted: #7A746C; --accent: #2D5A3D; }
+  body { font-family: 'DM Mono', monospace; background: var(--bg); color: var(--text); min-height: 100vh; }
+  header { padding: 1.5rem 2rem; border-bottom: 1px solid var(--border); background: var(--surface); }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .logo-icon { width: 32px; height: 32px; background: var(--accent); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+  .logo-icon svg { width: 18px; height: 18px; fill: none; stroke: white; stroke-width: 1.5; }
+  .logo-name { font-family: 'Fraunces', Georgia, serif; font-size: 18px; font-weight: 500; color: var(--text); }
+  .logo-name span { color: var(--accent); }
+  main { max-width: 700px; margin: 3rem auto; padding: 0 1.5rem 3rem; }
+  h1 { font-family: 'Fraunces', Georgia, serif; font-size: 32px; font-weight: 300; margin-bottom: 0.5rem; }
+  .updated { font-size: 12px; color: var(--muted); margin-bottom: 2rem; }
+  h2 { font-size: 14px; font-weight: 500; margin: 2rem 0 0.75rem; color: var(--text); }
+  p { font-size: 13px; color: var(--muted); line-height: 1.9; margin-bottom: 1rem; }
+  a { color: var(--accent); }
+  footer { text-align: center; padding: 1.5rem; font-size: 11px; color: var(--muted); border-top: 1px solid var(--border); }
+</style>
 </head>
-<body style="max-width:700px;margin:2rem auto;font-family:sans-serif;line-height:1.8;padding:0 1.5rem;color:#1a1714">
-  <h1 style="font-size:28px;margin-bottom:0.5rem">Privacy Policy</h1>
-  <p style="color:#888;margin-bottom:2rem">Last updated: January 2025</p>
+<body>
+<header>
+  <a href="/" class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 18 18"><rect x="2" y="2" width="14" height="14" rx="2"/><path d="M6 6h6M6 9h6M6 12h4"/></svg>
+    </div>
+    <span class="logo-name">Sheet<span>PDF</span></span>
+  </a>
+</header>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 2025</p>
 
-  <h2 style="font-size:16px;margin-bottom:8px">Your Data</h2>
-  <p style="margin-bottom:1.5rem">SheetPDF processes all files locally in your browser. No files, data or personal information is ever uploaded to our servers. We do not store anything you convert.</p>
+  <p>SheetPDF ("we", "us", or "our") operates the website at exceltopdf-beta.vercel.app. This page explains how we handle your information when you use our free Excel to PDF conversion service.</p>
 
-  <h2 style="font-size:16px;margin-bottom:8px">Advertising</h2>
-  <p style="margin-bottom:1.5rem">We use Google AdSense to display advertisements. Google may use cookies to show relevant ads based on your browsing history. You can opt out at <a href="https://adssettings.google.com">adssettings.google.com</a>.</p>
+  <h2>Your files stay on your device</h2>
+  <p>SheetPDF converts Excel files entirely within your browser using JavaScript. Your spreadsheet files are never uploaded to any server. All processing happens locally on your device. We have no access to the content of any files you convert and we do not store any of your data.</p>
 
-  <h2 style="font-size:16px;margin-bottom:8px">Analytics</h2>
-  <p style="margin-bottom:1.5rem">We use Google Analytics to understand how visitors use our site. This data is fully anonymous and does not identify individuals.</p>
+  <h2>Information we collect</h2>
+  <p>We do not collect any personally identifiable information. We do not require you to create an account or provide any personal details to use our service.</p>
 
-  <h2 style="font-size:16px;margin-bottom:8px">Cookies</h2>
-  <p style="margin-bottom:1.5rem">We do not set any cookies ourselves. Google AdSense and Google Analytics may set their own cookies for ad personalisation and analytics.</p>
+  <h2>Analytics</h2>
+  <p>We use Google Analytics 4 to understand how visitors use SheetPDF. This collects anonymous data such as page views, session duration, general geographic location (country/city level), and the type of device and browser you use. This data is aggregated and does not identify individual users. You can opt out of Google Analytics by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 
+  <h2>Advertising</h2>
+  <p>We use Google AdSense to display advertisements on our website. Google AdSense may use cookies and similar technologies to show you personalised ads based on your browsing behaviour across websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to our site and/or other sites on the internet. You can opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google's Ads Settings</a>. For more information on how Google uses data, visit <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-  <p style="margin-top:2rem"><a href="/">← Back to SheetPDF</a></p>
+  <h2>Cookies</h2>
+  <p>SheetPDF itself does not use cookies. Our analytics provider (Google Analytics) and advertising provider (Google AdSense) may set cookies in your browser. You can control or delete cookies through your browser settings at any time.</p>
+
+  <h2>Third-party services</h2>
+  <p>Our website uses the following third-party services, each governed by their own privacy policies: Google Analytics (analytics), Google AdSense (advertising), Google Fonts (typography), and Vercel (hosting). We encourage you to review the privacy policies of these services.</p>
+
+  <h2>Children's privacy</h2>
+  <p>SheetPDF is not directed at children under the age of 13. We do not knowingly collect any information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Continued use of SheetPDF after any changes constitutes your acceptance of the new policy.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions about this Privacy Policy, you can contact us via the feedback form on our main page.</p>
+
+  <p style="margin-top:2rem;"><a href="/">&larr; Back to SheetPDF</a></p>
+</main>
+<footer>SheetPDF &middot; <a href="/">Home</a> &middot; <a href="/terms.html">Terms of Use</a></footer>
 </body>
 </html>
